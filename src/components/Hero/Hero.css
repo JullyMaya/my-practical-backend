@@ -1,0 +1,45 @@
+
+.hero {
+  min-height: 100vh;
+  background-image: url("./assets/images/hero.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  background-color: rgba(0, 0, 0, 0.6);
+
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  color: whitesmoke;
+
+  font-size: 50px;
+  margin-bottom: 15px;
+
+  text-transform: capitalize;
+}
+
+.hero-content p {
+  color: rgb(239, 239, 183);
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  margin-bottom: 20px;
+}

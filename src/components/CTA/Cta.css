@@ -1,0 +1,55 @@
+.cta {
+  padding: 80px 10%;
+
+  background-color: #007bff;
+
+  text-align: center;
+
+  color: white;
+}
+
+.cta-content {
+  max-width: 900px;
+
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  font-size: 45px;
+
+  padding-bottom: 20px;
+}
+
+.cta-content p {
+  font-size: 18px;
+
+  line-height: 1.6;
+
+  padding-bottom: 25px;
+}
+
+.cta-button {
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 20px;
+
+  text-decoration: none;
+
+  background-color: black;
+
+  padding: 12px 25px;
+
+  color: wheat;
+
+  transition: 0.3s ease;
+}
+
+.cta-button:hover {
+  color: white;
+
+  background-color: red;
+
+  transform: translateY(-3px);
+}
